@@ -1,0 +1,11 @@
+1.
+l'en-tête regex.h (et souvent sys/types.h avant selon les systèmes).
+
+2.
+la fonction regcomp().
+
+3.
+en appelant la fonction regexec() avec l'expression compilée, la chaîne à tester, le nombre de correspondances voulues, un tableau de structures regmatch_t et des options.
+
+4.
+regexec() renvoie 0 si une correspondance est trouvée (ou REG_NOMATCH sinon), et les positions exactes de début et de fin (rm_so et rm_eo) dans la chaîne sont stockées dans le tableau de regmatch_t; on peut aussi formater un message d'erreur avec regerror() et libérer la mémoire avec regfree().
