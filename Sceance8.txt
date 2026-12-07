@@ -1,0 +1,23 @@
+1.
+une machine à états finis (finite state machine), un modèle de calcul composé d'un nombre fini d'états et de transitions entre ces états selon des entrées.
+
+2.
+un automate fini déterministe (deterministic finite automaton), un automate fini où, pour chaque état et chaque symbole d'entrée, il existe exactement une transition suivante.
+
+3.
+un automate fini non déterministe (nondeterministic finite automaton), un automate fini où un état peut avoir plusieurs transitions possibles pour un même symbole d'entrée, ou des transitions spontanées (sans lire de symbole).
+
+4.
+l'équivalent français de DFA : automate fini déterministe.
+
+5.
+l'ensemble fini d'états, l'alphabet d'entrée (ensemble fini de symboles), la fonction de transition, l'état initial et l'ensemble des états acceptants (ou finaux).
+
+6.
+des automates finis avec sortie : la machine de Moore associe une sortie à chaque état, tandis que la machine de Mealy associe une sortie à chaque transition (état et entrée). elles étendent les automates classiques en produisant des sorties au lieu de simplement accepter ou rejeter un mot.
+
+7.
+un automate où le comportement futur n'est pas uniquement déterminé par l'état courant et l'entrée courante (plusieurs choix possibles ou transitions vides), tout en restant équivalent en puissance aux automates déterministes.
+
+8.
+un automate accepte un mot (ou une chaîne) s'il existe un chemin de transitions partant de l'état initial, lisant tous les symboles du mot et arrivant dans un état acceptant ; l'ensemble des mots acceptés forme le langage reconnu par l'automate.
