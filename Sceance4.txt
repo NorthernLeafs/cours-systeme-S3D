@@ -1,0 +1,32 @@
+1.
+un langage reconnu par un automate fini ou décrit par une expression régulière.
+
+2.
+en théorie, c'est pareil qu'un langage régulier : un langage construit a partir d'ensembles finis (ou vide) avec l'union, la concatenation et la repetition (etoile).
+
+3.
+autant de lettres a suivies d'autant de lettres b : il faut compter, ce qu'un automate fini ne peut pas faire avec une memoire limitée.
+
+4.
+avec trois operations de base :
+    -le choix (ou) : prendre un mot de la premiere expression ou de la deuxième.
+    -la concatenation (suite) : coller un mot de la premiere expression puis un mot de la seconde.
+    -la repetition (etoile) : répéter zero fois, une fois ou plusieurs fois.
+
+5.
+oui, ils ont exactement la meme puissance : tout langage régulier a une expression régulière, et toute expression régulière définit un langage régulier.
+
+6.
+oui, comme la repetition une fois ou plus, zero ou une fois, un nombre precis de repetitions, un caractere quelconque, un groupe de caractères, le debut ou la fin d'une ligne, et les parentheses pour grouper.
+
+7.
+stephen cole kleene dans les années 1950, puis ken thompson les a intégrées dans des outils Unix a la fin des années 1960.
+
+8.
+chercher, filtrer, verifier ou extraire du texte (dans grep, sed, awk, les compilateurs ou la validation de saisies).
+
+9.
+elles different surtout par les symboles disponibles, l'obligation ou non d'utiliser un caractère d'échappement, et les fonctions ajoutées :
+	-simple regular expressions : forme très ancienne et simple, avec peu d'opérations et sans choix ou repetitions avancées.
+	-POSIX basic regular expressions : standard historique (souvent par défaut dans grep ou sed) ou certains groupes et comptages 	demandent un antislash, avec moins d'options directes.
+	-POSIX extended regular expressions : standard étendu (comme grep -E ou awk) ou les groupes, choix et repetitions s'écrivent 	directement sans antislash.
