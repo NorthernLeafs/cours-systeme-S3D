@@ -1,5 +1,5 @@
 1.
-ken thompson a cree grep en 1973 pour unix. le nom vient de la commande de l'editeur ed : g/re/p (global, regular expression, print), qui signifie chercher globalement un motif (expression reguliere) et afficher les lignes correspondantes.
+Ken Thompson a crée grep en 1973 pour Unix. le nom vient de la commande de l'éditeur ed : g/re/p (global, regular expression, print), qui signifie chercher globalement un motif (expression régulière) et afficher les lignes correspondantes.
 
 2.
 on peut utiliser l'option -e pour chaque motif (grep -e motif1 -e motif2 fichier), utiliser l'option -E avec le symbole ou (grep -E "motif1|motif2" fichier), ou mettre un motif par ligne dans un fichier et utiliser grep -f motifs.txt fichier.

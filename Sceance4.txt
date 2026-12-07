@@ -17,10 +17,10 @@ avec trois operations de base :
 oui, ils ont exactement la meme puissance : tout langage régulier a une expression régulière, et toute expression régulière définit un langage régulier.
 
 6.
-oui, comme la repetition une fois ou plus, zero ou une fois, un nombre precis de repetitions, un caractere quelconque, un groupe de caractères, le debut ou la fin d'une ligne, et les parentheses pour grouper.
+oui, comme la repetition une fois ou plus, zero ou une fois, un nombre precis de repetitions, un caractère quelconque, un groupe de caractères, le debut ou la fin d'une ligne, et les parentheses pour grouper.
 
 7.
-stephen cole kleene dans les années 1950, puis ken thompson les a intégrées dans des outils Unix a la fin des années 1960.
+Stephen Cole Kleene dans les années 1950, puis Ken Thompson les a intégrées dans des outils Unix a la fin des années 1960.
 
 8.
 chercher, filtrer, verifier ou extraire du texte (dans grep, sed, awk, les compilateurs ou la validation de saisies).

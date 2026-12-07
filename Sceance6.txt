@@ -1,0 +1,8 @@
+1.
+java.util.regex.Pattern et java.util.regex.Matcher (ou java.util.regex.* pour importer tout le paquet).
+
+2.
+compiler l'expression régulière avec Pattern.compile, créer un Matcher sur la chaine a analyser avec matcher(), puis lancer une recherche ou une verification (comme matches(), find() ou lookingAt()).
+
+3.
+la bibliothèque java.util.regex (Pattern et Matcher) est conseille quand on réutilise souvent la meme expression régulière ou qu'on veut extraire des groupes ou des positions precises dans le texte; la méthode matches() de String (comme chaine.matches("regex")) est plus courte et pratique pour verifier d'un coup si toute la chaine correspond a un motif ponctuel, mais elle recompile l'expression a chaque appel.
