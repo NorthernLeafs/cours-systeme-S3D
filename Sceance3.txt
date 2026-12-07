@@ -1,0 +1,36 @@
+1.
+ une fonction qui s’appelle elle-même directement ou indirectement, avec une condition d’arrêt (cas de base) pour éviter une boucle infinie.
+int fact(int n) {
+if (n <= 1) return 1;
+return n * fact(n - 1);
+}
+
+2.
+un cas particulier de récursion où l’appel récursif est la toute dernière opération effectuée par la fonction (rien n’est calculé après le retour de l’appel). certains compilateurs (ex : gcc avec -O2) l’optimisent en boucle (TCO) pour ne pas consommer de pile.
+
+3.
+exprimer naturellement des problèmes divisibles en sous-problèmes similaires ou sur des structures récursives : arbres, graphes, parcours de dossiers, tri rapide/fusion, calcul mathématique (factorielle, fibonacci, puissance).
+
+4.
+en théorie, tout langage turing-complet permet de simuler la récursion (via une pile explicite). en pratique, presque tous les langages modernes l’autorisent, mais certains langages anciens ou très contraints ne la supportent pas nativement.
+
+5.
+par exemple : le fortran 77 (pas de récursion standard à l’époque), le cobol classique (dans beaucoup de configurations anciennes), ou certains assembleurs/langages embarqués très simples sans pile d’appels dédiée.
+
+6.
+oui, toujours (tout algorithme itératif peut s’écrire de façon récursive, souvent en passant l’état en paramètres).
+
+7.
+oui, toujours (en utilisant une boucle et une pile explicite sur le tas ou un tableau pour simuler la pile d’appels).
+
+8.
+oui, souvent, à cause du coût de l’appel de fonction (empilement/dépilement du cadre, passage d’arguments, parfois recalculs si mal écrit comme fibonacci naïf). avec optimisation (-O2) ou récursion terminale, l’écart peut devenir négligeable ou nul.
+
+9.
+oui : chaque appel non optimisé réserve un cadre sur la pile (stack) pour ses variables locales, paramètres et adresse de retour. si la récursion est trop profonde, on obtient un stack overflow.
+
+10.
+le compilateur génère du code qui prépare les arguments, sauvegarde l’adresse de retour, alloue un nouveau cadre sur la pile (stack) à chaque appel, puis dépile au return. il peut aussi appliquer des optimisations (inlining, tail-call optimization).
+
+11.
+elles restent intactes dans leur propre cadre (stack frame) sur la pile, en attendant que l’appel récursif se termine et renvoie son résultat. chaque appel a donc ses propres copies des paramètres et variables locales (sauf variables globales ou static, qui sont partagées).
